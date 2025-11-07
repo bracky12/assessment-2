@@ -1,0 +1,93 @@
+/*
+  Author: Bracky
+  File: styles.css
+  Description: Shared external CSS stylesheet for Bracky's Portfolio site.
+  This file defines colors, fonts, and layout for all pages.
+*/
+
+/* === Global Styles === */
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  font-size: 16px;
+  color: #333;
+  background-color: #f9f9f9;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+/* === Header Styles === */
+header {
+  background-color: #004aad;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2em;
+}
+
+/* === Navigation Styles === */
+nav {
+  background-color: #023e8a;
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+nav ul li {
+  display: inline-block;
+  margin: 0 15px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  padding: 10px 15px;
+  border-radius: 5px;
+}
+
+nav ul li a:hover {
+  background-color: #0077b6;
+}
+
+/* === Main Content === */
+main {
+  padding: 20px;
+  text-align: center;
+}
+
+section {
+  margin-bottom: 30px;
+}
+
+h2 {
+  color: #004aad;
+}
+
+/* === Image Styling === */
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* === Footer Styles === */
+footer {
+  background-color: #004aad;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 40px;
+}
+
+/* === Utility Classes === */
+.text-center {
+  text-ali
